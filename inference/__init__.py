@@ -1,0 +1,1 @@
+"""Moduły wnioskowania bayesowskiego (MCMC)."""

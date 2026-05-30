@@ -1,0 +1,25 @@
+# Core scientific stack
+numpy>=1.24,<2.0
+scipy>=1.10
+pandas>=2.0
+
+# Bayesian inference (JAX-based)
+jax>=0.4.25
+jaxlib>=0.4.25
+numpyro>=0.13
+arviz>=0.17
+
+# Differentiable SDE solver for Heston path simulation
+diffrax>=0.5
+equinox>=0.11
+
+# Option pricing / implied vol utilities
+financepy>=0.34
+
+# Market data
+yfinance>=0.2.40
+
+# Visualization
+plotly>=5.18
+kaleido>=0.2.1
+matplotlib>=3.7
